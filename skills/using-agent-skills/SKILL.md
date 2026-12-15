@@ -24,21 +24,17 @@ flowchart TD
     %% Ideation and scoping
     Intent -->|Clarify vague idea| Idea[idea-refine]
     Intent -->|Test assumptions| Grill[grill-me / grilling]
-    Intent -->|Manage context limits| Context[context-engineering]
     Intent -->|Cut conversation tokens| Cave[caveman]
 
     %% Architecture and design
     Intent -->|Generate C4 architecture docs| SysDocs[system-design-docs]
     Intent -->|Find shallow modules| ArchSmells[improve-codebase-architecture]
     Intent -->|Smallest change / YAGNI| Pony[ponytail]
-    Intent -->|Strict TypeScript types| TS[typescript-best-practices]
 
     %% Code quality and review
     Intent -->|Multi-agent codebase audit| DistAudit[distributed-code-audit]
     Intent -->|Review standards and specs| Review[code-review]
     Intent -->|Audit bloat and conditionals| Thermo[thermo-nuclear-code-quality-review]
-    Intent -->|Simplify logic| Simplify[code-simplification]
-    Intent -->|Security and OWASP audit| Sec[security-and-hardening]
     Intent -->|Remove AI boilerplate| Deslop[deslop]
     Intent -->|Cut AI tells from writing| Unslop[unslop]
 
@@ -47,6 +43,7 @@ flowchart TD
 
     %% Frontend and mobile
     Intent -->|Distinctive UI styling| FrontDesign[frontend-design]
+    Intent -->|Two-model UI/UX council review| UICouncil[ui-council]
     Intent -->|Accessibility and UI audit| WebGuide[web-design-guidelines]
     Intent -->|React and Next.js performance| ReactRules[vercel-react-best-practices]
     Intent -->|React Native and Expo patterns| NativeRules[vercel-react-native-skills]
@@ -61,7 +58,6 @@ flowchart TD
 - `idea-refine`. Clarify ideas with structured divergent and convergent thinking.
 - `grill-me`. Interview user to test assumptions before building.
 - `grilling`. Question engine backing `grill-me`.
-- `context-engineering`. Curate active files, rules, and token budgets to keep context within limits.
 - `caveman`. Terse communication voice that cuts fluff and saves tokens while keeping technical facts.
 
 ### 2. Architecture and engineering practices
@@ -69,15 +65,12 @@ flowchart TD
 - `system-design-docs`. Generate C4 diagrams and docs under `docs/architecture/` with subagents.
 - `improve-codebase-architecture`. Scan shallow modules and generate an interactive HTML report.
 - `ponytail`. Smallest working change, minimal diffs, standard libraries, and no bloat.
-- `typescript-best-practices`. Enforce typed boundaries, runtime validation, and domain modeling.
 - `tdd`. Test-driven development with red-green-refactor loops.
 
 ### 3. Code quality, review, and anti-slop
 
 - `distributed-code-audit`. Partition codebase across parallel review agents and generate an HTML scorecard.
 - `code-review`. Run two review passes for repository standards and task specs.
-- `code-simplification`. Simplify logic and cut unnecessary abstractions without breaking behavior.
-- `security-and-hardening`. Audit code against OWASP Top 10, auth flaws, and dependency risks.
 - `thermo-nuclear-code-quality-review`. Strict audit for bloated files, tangled logic, and leaky abstractions.
 - `deslop`. Remove AI boilerplate, duplicate comments, and defensive clutter from code.
 - `unslop`. Cut AI writing tells, filler phrases, and sycophantic phrasing from prose.
@@ -85,6 +78,7 @@ flowchart TD
 ### 4. Frontend, design systems, and mobile
 
 - `frontend-design`. Guide visual hierarchy, typography, and color to avoid generic default styling.
+- `ui-council`. Run an independent two-model UI/UX review on rendered screenshots and code, merging verified consensus findings and maintainer decisions.
 - `web-design-guidelines`. Audit interfaces for accessibility, keyboard navigation, and layout consistency.
 - `vercel-react-best-practices`. Apply performance and composition rules for React and Next.js applications.
 - `vercel-react-native-skills`. Apply performance patterns for React Native and Expo lists and animations.
@@ -108,8 +102,8 @@ These rules govern agent execution across all skills:
 
 Skills can be combined for specific workflows:
 
-- **New feature.** `idea-refine` to scope, `grill-me` to test assumptions, `ponytail` or `tdd` to build minimum code, `code-simplification` to clean logic, and `deslop` to remove AI clutter.
-- **Codebase health check.** `distributed-code-audit` for parallel review, `improve-codebase-architecture` for module depth, and `security-and-hardening` for vulnerability audit.
+- **New feature.** `idea-refine` to scope, `grill-me` to test assumptions, `ponytail` or `tdd` to build minimum code, `code-review` to verify standards and specs, and `deslop` to remove AI clutter.
+- **Codebase health check.** `distributed-code-audit` for parallel review and `improve-codebase-architecture` for module depth.
 - **Architecture documentation.** `system-design-docs` to extract C4 blueprints and markdown docs.
-- **Frontend overhaul.** `frontend-design` for visual guidelines, `web-design-guidelines` for accessibility, and `vercel-react-best-practices` for runtime speed.
+- **Frontend overhaul.** `frontend-design` for visual guidelines, `ui-council` for multi-model UI/UX review, `web-design-guidelines` for accessibility, and `vercel-react-best-practices` for runtime speed.
 - **Low-token terminal work.** `caveman` to keep agent output terse during long debug sessions.
