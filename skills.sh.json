@@ -11,12 +11,11 @@
     },
     {
       "title": "Ideation, scoping, and context",
-      "description": "Clarify requirements, test assumptions, and structure agent context for sessions.",
+      "description": "Clarify requirements, test assumptions, and keep agent output concise.",
       "skills": [
         "idea-refine",
         "grill-me",
         "grilling",
-        "context-engineering",
         "caveman"
       ]
     },
@@ -26,8 +25,6 @@
       "skills": [
         "distributed-code-audit",
         "code-review",
-        "code-simplification",
-        "security-and-hardening",
         "thermo-nuclear-code-quality-review",
         "deslop",
         "unslop"
@@ -35,20 +32,20 @@
     },
     {
       "title": "Architecture and engineering practices",
-      "description": "Test-driven development, system design blueprints, deep module design, and TypeScript practices.",
+      "description": "Test-driven development, system design blueprints, deep module design, and minimal changes.",
       "skills": [
         "system-design-docs",
         "tdd",
         "improve-codebase-architecture",
-        "ponytail",
-        "typescript-best-practices"
+        "ponytail"
       ]
     },
     {
       "title": "Frontend, design systems, and mobile",
-      "description": "Visual design direction, web interface guidelines, and React/React Native performance.",
+      "description": "Visual design direction, multi-model UI council workflows, web interface guidelines, and React/React Native performance.",
       "skills": [
         "frontend-design",
+        "ui-council",
         "web-design-guidelines",
         "vercel-react-best-practices",
         "vercel-react-native-skills"

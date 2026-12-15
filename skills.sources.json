@@ -16,20 +16,6 @@
       "path": "skills/engineering/code-review",
       "sync": true
     },
-    "code-simplification": {
-      "type": "community",
-      "author": "addyosmani",
-      "repository": "https://github.com/addyosmani/agent-skills",
-      "path": "skills/code-simplification",
-      "sync": true
-    },
-    "context-engineering": {
-      "type": "community",
-      "author": "addyosmani",
-      "repository": "https://github.com/addyosmani/agent-skills",
-      "path": "skills/context-engineering",
-      "sync": true
-    },
     "deslop": {
       "type": "community",
       "author": "cursor",
@@ -87,13 +73,6 @@
       "path": "skills/ponytail",
       "sync": true
     },
-    "security-and-hardening": {
-      "type": "community",
-      "author": "addyosmani",
-      "repository": "https://github.com/addyosmani/agent-skills",
-      "path": "skills/security-and-hardening",
-      "sync": true
-    },
     "system-design-docs": {
       "type": "custom",
       "author": "Bert0ns",
@@ -116,12 +95,13 @@
       "path": "thermos/skills/thermo-nuclear-code-quality-review",
       "sync": true
     },
-    "typescript-best-practices": {
-      "type": "community",
-      "author": "cursor",
-      "repository": "https://github.com/cursor/plugins",
-      "path": "pstack/skills/typescript-best-practices",
-      "sync": true
+    "ui-council": {
+      "type": "custom",
+      "author": "Bert0ns",
+      "repository": "local",
+      "project": "anteater",
+      "path": ".agents/skills/ui-council",
+      "sync": false
     },
     "unslop": {
       "type": "community",
